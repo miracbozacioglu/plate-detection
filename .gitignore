@@ -27,6 +27,11 @@ runs/**/*
 !runs/detect/yolo_detect/weights/
 !runs/detect/yolo_detect/weights/best.pt
 
+# ⭐ Tahmin (predict) çıktı görselleri README'de görünsün diye YÜKLENSİN
+!runs/detect/predict/
+!runs/detect/predict/*.jpg
+!runs/detect/predict/*.png
+
 # ---- Python ----
 __pycache__/
 *.py[cod]

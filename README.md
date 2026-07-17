@@ -33,16 +33,19 @@ Eğitim sonucunda elde edilen **en iyi model ağırlığı** (`best.pt`) depoya 
 Modelin araç görselleri üzerinde ürettiği **sınırlayıcı kutu (bounding-box)** içeren tespit sonuçları:
 
 <p align="center">
-  <img width="32%" src="runs/detect/predict/ornek_1.jpg" alt="Plaka Tespiti Örnek 1">
-  <img width="32%" src="runs/detect/predict/ornek_2.jpg" alt="Plaka Tespiti Örnek 2">
-  <img width="32%" src="runs/detect/predict/ornek_3.jpg" alt="Plaka Tespiti Örnek 3">
+  <img width="32%" src="runs/detect/predict/61.jpg" alt="Plaka Tespiti Örnek 1">
+  <img width="32%" src="runs/detect/predict/78.jpg" alt="Plaka Tespiti Örnek 2">
+  <img width="32%" src="runs/detect/predict/281.jpg" alt="Plaka Tespiti Örnek 3">
+</p>
+<p align="center">
+  <img width="32%" src="runs/detect/predict/108.jpg" alt="Plaka Tespiti Örnek 4">
+  <img width="32%" src="runs/detect/predict/130.jpg" alt="Plaka Tespiti Örnek 5">
+  <img width="32%" src="runs/detect/predict/203.jpg" alt="Plaka Tespiti Örnek 6">
 </p>
 
 <p align="center">
-  <i>🔎 Yeşil/mavi kutular ile işaretlenmiş alanlar, modelin tespit ettiği plaka bölgeleridir.</i>
+  <i>🔎 Kutular ile işaretlenmiş alanlar, modelin tespit ettiği plaka bölgeleridir.</i>
 </p>
-
-> 💡 **Not:** Yukarıdaki görseller birer yer tutucudur (placeholder). Kendi tahmin çıktılarınızı `runs/detect/predict/` klasörüne ekleyerek bu bölümü güncelleyebilirsiniz.
 
 <hr>
 
