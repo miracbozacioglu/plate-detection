@@ -33,13 +33,13 @@ Eğitim sonucunda elde edilen **en iyi model ağırlığı** (`best.pt`) depoya 
 Modelin araç görselleri üzerinde ürettiği **sınırlayıcı kutu (bounding-box)** içeren tespit sonuçları:
 
 <p align="center">
-  <img width="32%" src="runs/detect/predict/61.jpg" alt="Plaka Tespiti Örnek 1">
+  <img width="32%" src="runs/detect/predict/240.jpg" alt="Plaka Tespiti Örnek 1">
   <img width="32%" src="runs/detect/predict/78.jpg" alt="Plaka Tespiti Örnek 2">
   <img width="32%" src="runs/detect/predict/281.jpg" alt="Plaka Tespiti Örnek 3">
 </p>
 <p align="center">
-  <img width="32%" src="runs/detect/predict/108.jpg" alt="Plaka Tespiti Örnek 4">
-  <img width="32%" src="runs/detect/predict/130.jpg" alt="Plaka Tespiti Örnek 5">
+  <img width="32%" src="runs/detect/predict/247.jpg" alt="Plaka Tespiti Örnek 4">
+  <img width="32%" src="runs/detect/predict/180.jpg" alt="Plaka Tespiti Örnek 5">
   <img width="32%" src="runs/detect/predict/203.jpg" alt="Plaka Tespiti Örnek 6">
 </p>
 
