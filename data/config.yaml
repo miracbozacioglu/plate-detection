@@ -1,0 +1,8 @@
+path: data/plate_dataset
+
+train: ./images/train
+val: ./images/test
+test: ./images/valid
+
+nc: 1
+names: ['licence_plate']

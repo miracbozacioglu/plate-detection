@@ -1,0 +1,47 @@
+# =========================================================
+#  Plaka Tespiti (YOLOv8) - .gitignore
+# =========================================================
+
+# ---- Veri Seti (data/) ----
+# Veri seti klasörlerini ve arşivlerini gönderme
+data/plate_dataset/
+data/*.zip
+*.zip
+
+# ---- Model Ağırlıkları ----
+# Ana dizine ve rastgele yerlere gelebilecek tüm .pt dosyalarını yok say
+*.pt
+*.pth
+*.onnx
+
+# ---- YOLO Çıktıları (runs/) ----
+# runs/ klasörünün TÜM içeriğini yok say
+runs/*
+runs/**/*
+
+# ---- İSTİSNA (Exception) ----
+# ⭐ En iyi model ağırlığı GitHub'a YÜKLENSİN
+!runs/
+!runs/detect/
+!runs/detect/yolo_detect/
+!runs/detect/yolo_detect/weights/
+!runs/detect/yolo_detect/weights/best.pt
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---- Ortam & IDE ----
+.env
+.vscode/
+.idea/
+*.log
+
+# ---- İşletim Sistemi ----
+.DS_Store
+Thumbs.db
